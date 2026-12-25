@@ -3,7 +3,7 @@ module github.com/blinklabs-io/merkle-patricia-forestry
 go 1.26.11
 
 require (
-	github.com/blinklabs-io/gouroboros v0.225.6
+	github.com/blinklabs-io/gouroboros v0.227.2
 	golang.org/x/crypto v0.62.0
 )
 
